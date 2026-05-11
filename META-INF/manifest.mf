@@ -1,0 +1,127 @@
+Manifest-Version: 1.0
+
+Name: manifest.json
+Digest-Algorithms: SHA1 SHA256
+SHA1-Digest: pjOessi3vlQTklO2UzPanmu+/DI=
+SHA256-Digest: 6oDSAuLEUEgyogBfSFpTGz7g2lrjRHBEXnywSx5GUEQ=
+
+Name: .gitattributes
+Digest-Algorithms: SHA1 SHA256
+SHA1-Digest: eNYbjVV32JCaM+Um8LlopaaoHBw=
+SHA256-Digest: 2PsN5HklOPk4IrLA0jVgSSEpnV5Uo9bsemyzRTbovx4=
+
+Name: widget.css
+Digest-Algorithms: SHA1 SHA256
+SHA1-Digest: 62ZlgbKVMusHM8QFF1IXd8cJj9M=
+SHA256-Digest: J4QnTkxN15xA7SEY6l3MZVEYIZODNyCxQNUXF0kMTmc=
+
+Name: content.js
+Digest-Algorithms: SHA1 SHA256
+SHA1-Digest: iXG6zx9qq0FuEqCn2B+CuuOVlJM=
+SHA256-Digest: yj5aVsMfYTt+ar2f3lmcFwrzz4hsg0D5YG9uzFZGf8Q=
+
+Name: faq.md
+Digest-Algorithms: SHA1 SHA256
+SHA1-Digest: leuySC8YoYBDrkmTa+qPvyeunGI=
+SHA256-Digest: 1FuzlHwpOPOMtBjsvH6al0E+8Jx2DnIos2YnrUfnrVg=
+
+Name: content.css
+Digest-Algorithms: SHA1 SHA256
+SHA1-Digest: IWWFXgQmULsekmMfnzztOvpjZe8=
+SHA256-Digest: vzuC/C77gmpxnARGUlUVM9BVJJFidCAE4wZ5cq359NQ=
+
+Name: README.md
+Digest-Algorithms: SHA1 SHA256
+SHA1-Digest: luMQX9jP0jIDA01M3jiDlr50Thg=
+SHA256-Digest: YSLf/ECiYPaCwcnRHdXOEGIIirtBGsVIYoS4mQV9Hcg=
+
+Name: theme.js
+Digest-Algorithms: SHA1 SHA256
+SHA1-Digest: sIP9oqkDKYfemmYaNc0a7x+Pxwg=
+SHA256-Digest: agZCD7PLPExivwpDM+Wm52He8IUu2yTIySh5A7/H1fs=
+
+Name: widget.js
+Digest-Algorithms: SHA1 SHA256
+SHA1-Digest: 5HxsHEyHeR/zlBs0P3SeLWYkdP4=
+SHA256-Digest: cfxquMJ//7OEjSCcCmxpX2XYSE+a7LWgfIyNQpTLA/A=
+
+Name: LICENSE
+Digest-Algorithms: SHA1 SHA256
+SHA1-Digest: D4JpQqNkSlvvZunfn6FAdOrXJA0=
+SHA256-Digest: 9QhAPpLupva19zLT3jqDocW1V0vDZA6wPAj8RcA0xdY=
+
+Name: popup/style.css
+Digest-Algorithms: SHA1 SHA256
+SHA1-Digest: EHnYx0Y4lLUl1L5QZXIWf2MwP90=
+SHA256-Digest: ks5lTg8BDdkPXkpIHZqfzFg5+AJArWGE5D4ukq2SfQw=
+
+Name: popup/popup.js
+Digest-Algorithms: SHA1 SHA256
+SHA1-Digest: 58JXJiChShZtcGCklhHk3kY2CRc=
+SHA256-Digest: w8kjdO3tMJHMACDx11rhLDkRAzlgVHgshUl4hOOJPa4=
+
+Name: popup/popup.html
+Digest-Algorithms: SHA1 SHA256
+SHA1-Digest: vtlstvkHp6PIVT2EBaTDLyH/ieY=
+SHA256-Digest: ILD0Jpi573bmddHiB1tRyUrwR8CcDVm1KmvkFnlvOyM=
+
+Name: popup/functions/version-update.js
+Digest-Algorithms: SHA1 SHA256
+SHA1-Digest: c5o5mLUM1kKUIkEyHGPSWpRHTfQ=
+SHA256-Digest: KYxtWkMfjY5N+ZLH94NL+zwMQvbvQnoHzndoRJB3t0A=
+
+Name: popup/functions/header.js
+Digest-Algorithms: SHA1 SHA256
+SHA1-Digest: 33VPubi4zjouBBMgKgN2HYjxSI0=
+SHA256-Digest: aQJNgzB9MTqy2rdkIMkD00iwW+WbB6vNkP8h1WTQTJE=
+
+Name: popup/functions/input.js
+Digest-Algorithms: SHA1 SHA256
+SHA1-Digest: G5/WkP2IO66CsiLhXEX8E14mUos=
+SHA256-Digest: 5M2kH09ExJEV9ShSnbRxT6k5Vc6YWWB2VUrM8sX1HxE=
+
+Name: popup/functions/themes.js
+Digest-Algorithms: SHA1 SHA256
+SHA1-Digest: K/afGj+kHQ1BSqr31lSaiS57iKE=
+SHA256-Digest: Z12eu2E84KTjhapEUhlccE+Z9GV32M4W0ooGOQ0KOi8=
+
+Name: popup/functions/credits-text.js
+Digest-Algorithms: SHA1 SHA256
+SHA1-Digest: 5d9JtM4+bFunNdEwHDPmSF3oUOU=
+SHA256-Digest: vJSog85awaaQzmt4JAuAaL7/XNE5PO+SM8ziNMJc+uU=
+
+Name: web/popup.js
+Digest-Algorithms: SHA1 SHA256
+SHA1-Digest: kIlL5wKj4jh0FINCsNfvvip2wok=
+SHA256-Digest: En5OTfdpq3qEANZVKXey2QvHIoesdg4F1undi+3lXeU=
+
+Name: web/index.html
+Digest-Algorithms: SHA1 SHA256
+SHA1-Digest: Lkv3D0Pxs9TzNjS6YZmejCNVTdw=
+SHA256-Digest: MKUMjhq/AksTW/iLUqzH1gciQts00TKV6LVcms+xu50=
+
+Name: image/icon128.png
+Digest-Algorithms: SHA1 SHA256
+SHA1-Digest: c2DRNb9nqbkGy59dzU2P40sBZyo=
+SHA256-Digest: gw5BDrt4P/d0VIvvPbCLk1L/rS8hWizNu7OaXmAYrZM=
+
+Name: image/output-onlinegiftools.gif
+Digest-Algorithms: SHA1 SHA256
+SHA1-Digest: ldMA4FqgLQUMB9xnyKEbpalpa3Q=
+SHA256-Digest: RgkL1ZbEYP3XAPKLf1WspGYHNbWKOdHNIV6lJg4QUxI=
+
+Name: image/favicon.png
+Digest-Algorithms: SHA1 SHA256
+SHA1-Digest: 6v85HXq99cLlinKb3rLTtNYQDIs=
+SHA256-Digest: 0o/tsIdSN43goQXqd6AjRweL+SA9FpAx/DoNI7tmGsQ=
+
+Name: META-INF/cose.manifest
+Digest-Algorithms: SHA1 SHA256
+SHA1-Digest: Ybv5x36+xk8+9HODae3DwH+EXpI=
+SHA256-Digest: 9t3PZsM/k1Tv5giI9DB4fwx8fbbsI0HJN/G77mBhQdA=
+
+Name: META-INF/cose.sig
+Digest-Algorithms: SHA1 SHA256
+SHA1-Digest: USJfu+xsOubJc/CCTFvaAATzErM=
+SHA256-Digest: 7VwOT2hE3C/JKA5/dva/Ezm2bveajGpPPP+MBS7Ap/M=
+
